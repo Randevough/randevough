@@ -8,20 +8,22 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Consolas&weight=700&size=19&duration=2800&pause=1000&color=FFD253&background=F3EBDD00&center=true&vCenter=true&width=750&height=36&lines=Building+things+people+actually+use;Full-Stack+Developer+%C2%B7+UI%2FUX+Enthusiast;Turning+messy+ideas+into+shipped+products" />
     <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Consolas&weight=700&size=19&duration=2800&pause=1000&color=1736B6&background=F3EBDD00&center=true&vCenter=true&width=750&height=36&lines=Building+things+people+actually+use;Full-Stack+Developer+%C2%B7+UI%2FUX+Enthusiast;Turning+messy+ideas+into+shipped+products" />
-    <img src="https://readme-typing-svg.demolab.com?font=Consolas&weight=700&size=19&duration=2800&pause=1000&color=FFD253&background=F3EBDD00&center=true&vCenter=true&width=750&height=36&lines=Building+things+people+actually+use;Full-Stack+Developer+%C2%B7+UI%2FUX+Enthusiast;Turning+messy+ideas+into+shipped+products" alt="Typing Subtitle" />
+    <img src="https://readme-typing-svg.demolab.com?font=Consolas&weight=700&size=19&duration=2800&pause=1000&color=1736B6&background=F3EBDD00&center=true&vCenter=true&width=750&height=36&lines=Building+things+people+actually+use;Full-Stack+Developer+%C2%B7+UI%2FUX+Enthusiast;Turning+messy+ideas+into+shipped+products" alt="Typing Subtitle" />
   </picture>
 </div>
 
 <p align="center">
-  <strong>Open for contracts, full-time roles &amp; freelance</strong>
+  <strong>Open to internships &amp; freelance projects</strong>
 </p>
 
 <p align="center">
-  <a href="https://randevough.github.io/Portofolio/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-181818?style=flat&logo=safari&logoColor=1736b6" alt="Portfolio" /></a>
+  <a href="https://rafifernanda.site/"><img src="https://img.shields.io/badge/Portfolio-181818?style=flat&logo=safari&logoColor=f5f5f2" alt="Portfolio" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/muhamad-rafi-fernanda-5248a0301/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-181818?style=flat&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02LjQ2IDEwLjl2OC4zN0g5LjJWMTAuOUg2LjQ2TTcuODMgNi40NWExLjYgMS42IDAgMCAwLTEuNiAxLjYgMS42IDEuNiAwIDAgMCAxLjYgMS42IDEuNiAxLjYgMCAwIDAgMS42LTEuNiAxLjYgMS42IDAgMCAwLTEuNi0xLjZaIi8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/muhamad-rafi-fernanda-5248a0301/"><img src="https://img.shields.io/badge/LinkedIn-181818?style=flat&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02LjQ2IDEwLjl2OC4zN0g5LjJWMTAuOUg2LjQ2TTcuODMgNi40NWExLjYgMS42IDAgMCAwLTEuNiAxLjYgMS42IDEuNiAwIDAgMCAxLjYgMS42IDEuNiAxLjYgMCAwIDAgMS42LTEuNiAxLjYgMS42IDAgMCAwLTEuNi0xLjZaIi8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
   &nbsp;
+  <a href="https://rafifernanda.site/assets/CV_Muhamad%20Rafi%20Fernanda.pdf"><img src="https://img.shields.io/badge/CV-181818?style=flat" alt="CV" /></a>
   <a href="mailto:muhamadrafifernanda@gmail.com"><img src="https://img.shields.io/badge/Email-181818?style=flat&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="https://instagram.com/rafi_feranda"><img src="https://img.shields.io/badge/Instagram-181818?style=flat&logo=instagram&logoColor=f5f5f2" alt="Instagram @rafi_feranda" /></a>
 </p>
 
 <picture>
@@ -95,12 +97,12 @@ A few things I've built, broken, rebuilt, and eventually shipped.
 <tr>
 <td width="50%" align="center">
   <a href="https://github.com/Randevough/CodeQuest">
-    <img src="./assets/preview/code-quest-preview.png" width="100%" alt="CodeQuest Preview" />
+    <img src="./assets/preview/code-quest-preview.webp" width="100%" alt="CodeQuest Preview" />
   </a>
 </td>
 <td width="50%" align="center">
   <a href="https://aksaranetra.vercel.app/">
-    <img src="./assets/preview/aksara-netra-preview.png" width="100%" alt="AksaraNetra Preview" />
+    <img src="./assets/preview/aksara-netra-preview.webp" width="100%" alt="AksaraNetra Preview" />
   </a>
 </td>
 </tr>
@@ -139,12 +141,12 @@ An automated web accessibility audit platform with dedicated headless Chromium m
 <tr>
 <td width="50%" align="center">
   <a href="https://ukmcoding.site/">
-    <img src="./assets/preview/ukm-coding-preview.png" width="100%" alt="UKM Coding Preview" />
+    <img src="./assets/preview/ukm-coding-preview.webp" width="100%" alt="UKM Coding Preview" />
   </a>
 </td>
 <td width="50%" align="center">
   <a href="https://andalasiagroup.com/">
-    <img src="./assets/preview/andalasia-creative-preview.png" width="100%" alt="Andalasia Creative Preview" />
+    <img src="./assets/preview/andalasia-creative-preview.webp" width="100%" alt="Andalasia Creative Preview" />
   </a>
 </td>
 </tr>
@@ -239,14 +241,14 @@ Premier creative production house and event management agency website built with
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=Randevough&show_icons=true&hide_border=false&border_radius=8&border_color=30363d&bg_color=161b22&title_color=58a6ff&text_color=c9d1d9&icon_color=f06432&rank_icon=github" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=Randevough&show_icons=true&hide_border=false&border_radius=8&border_color=181818&bg_color=f3ebdd&title_color=1736b6&text_color=181818&icon_color=f06432&rank_icon=github" />
-    <img src="https://github-readme-stats-fast.vercel.app/api?username=Randevough&show_icons=true&hide_border=false&border_radius=8&border_color=30363d&bg_color=161b22&title_color=58a6ff&text_color=c9d1d9&icon_color=f06432&rank_icon=github" width="100%" alt="Randevough GitHub statistics" />
+    <img src="https://github-readme-stats-fast.vercel.app/api?username=Randevough&show_icons=true&hide_border=false&border_radius=8&border_color=181818&bg_color=f3ebdd&title_color=1736b6&text_color=181818&icon_color=f06432&rank_icon=github" width="100%" alt="Randevough GitHub statistics" />
   </picture>
 </td>
 <td width="50%" align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Randevough&layout=compact&hide_border=false&border_radius=8&border_color=30363d&bg_color=161b22&title_color=58a6ff&text_color=c9d1d9" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Randevough&layout=compact&hide_border=false&border_radius=8&border_color=181818&bg_color=f3ebdd&title_color=1736b6&text_color=181818" />
-    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Randevough&layout=compact&hide_border=false&border_radius=8&border_color=30363d&bg_color=161b22&title_color=58a6ff&text_color=c9d1d9" width="100%" alt="Randevough most used languages" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Randevough&layout=compact&hide_border=false&border_radius=8&border_color=181818&bg_color=f3ebdd&title_color=1736b6&text_color=181818" width="100%" alt="Randevough most used languages" />
   </picture>
 </td>
 </tr>
@@ -257,9 +259,9 @@ Premier creative production house and event management agency website built with
 My GitHub activity, visualized in a slightly more interesting way than a collection of green squares.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/galaga-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/galaga-contribution-graph.svg" />
-  <img src="./assets/galaga-contribution-graph-dark.svg" width="100%" alt="Galaga spaceship shooting through Randevough's GitHub contribution graph" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Randevough/randevough/output/galaga-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Randevough/randevough/output/galaga-contribution-graph.svg" />
+  <img src="https://raw.githubusercontent.com/Randevough/randevough/output/galaga-contribution-graph.svg" width="100%" alt="Galaga spaceship shooting through Randevough's GitHub contribution graph" />
 </picture>
 
 <br />
@@ -276,11 +278,13 @@ My GitHub activity, visualized in a slightly more interesting way than a collect
   I'm always interested in building interesting things.
 
   <p align="center">
-    <a href="https://randevough.github.io/Portofolio/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-181818?style=flat&logo=safari&logoColor=1736b6" alt="Portfolio" /></a>
+    <a href="https://rafifernanda.site/"><img src="https://img.shields.io/badge/Portfolio-181818?style=flat&logo=safari&logoColor=f5f5f2" alt="Portfolio" /></a>
     &nbsp;
-    <a href="https://www.linkedin.com/in/muhamad-rafi-fernanda-5248a0301/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-181818?style=flat&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02LjQ2IDEwLjl2OC4zN0g5LjJWMTAuOUg2LjQ2TTcuODMgNi40NWExLjYgMS42IDAgMCAwLTEuNiAxLjYgMS42IDEuNiAwIDAgMCAxLjYgMS42IDEuNiAxLjYgMCAwIDAgMS42LTEuNiAxLjYgMS42IDAgMCAwLTEuNi0xLjZaIi8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
+    <a href="https://www.linkedin.com/in/muhamad-rafi-fernanda-5248a0301/"><img src="https://img.shields.io/badge/LinkedIn-181818?style=flat&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02LjQ2IDEwLjl2OC4zN0g5LjJWMTAuOUg2LjQ2TTcuODMgNi40NWExLjYgMS42IDAgMCAwLTEuNiAxLjYgMS42IDEuNiAwIDAgMCAxLjYgMS42IDEuNiAxLjYgMCAwIDAgMS42LTEuNiAxLjYgMS42IDAgMCAwLTEuNi0xLjZaIi8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
     &nbsp;
+    <a href="https://rafifernanda.site/assets/CV_Muhamad%20Rafi%20Fernanda.pdf"><img src="https://img.shields.io/badge/CV-181818?style=flat" alt="CV" /></a>
     <a href="mailto:muhamadrafifernanda@gmail.com"><img src="https://img.shields.io/badge/Email-181818?style=flat&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+    <a href="https://instagram.com/rafi_feranda"><img src="https://img.shields.io/badge/Instagram-181818?style=flat&logo=instagram&logoColor=f5f5f2" alt="Instagram @rafi_feranda" /></a>
   </p>
 
   <br />
