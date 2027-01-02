@@ -35,7 +35,7 @@ I enjoy building full-stack apps from messy ideas. I care about how they feel to
 <tr>
 <td><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/scribbles/build-dark.svg" /> <img src="./assets/scribbles/build.svg" height="24" alt="" /></picture></td>
 <td><strong>BUILD</strong></td>
-<td>Full-stack web apps and experiments that start with ?what if??</td>
+<td>Full-stack web apps and experiments that start with "what if..."</td>
 </tr>
 <tr>
 <td><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/scribbles/design-dark.svg" /> <img src="./assets/scribbles/design.svg" height="24" alt="" /></picture></td>
@@ -45,7 +45,7 @@ I enjoy building full-stack apps from messy ideas. I care about how they feel to
 <tr>
 <td><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/scribbles/lead-dark.svg" /> <img src="./assets/scribbles/lead.svg" height="24" alt="" /></picture></td>
 <td><strong>LEAD</strong></td>
-<td>I help teams turn ?we should probably do this? into ?it?s live.?</td>
+<td>I help teams turn "we should probably do this" into "it's live."</td>
 </tr>
 </table>
 
@@ -67,7 +67,7 @@ I enjoy building full-stack apps from messy ideas. I care about how they feel to
   <em>Shipped</em>
   <p>Audits websites for accessibility and presents the results in a dashboard.</p>
   <p><code>Next.js</code> <code>TypeScript</code> <code>Playwright</code></p>
-  <p><a href="https://github.com/Randevough/AksaraNetra">Repo</a> ? <a href="https://aksaranetra.vercel.app/">Live demo</a></p>
+  <p><a href="https://github.com/Randevough/AksaraNetra">Repo</a> &nbsp;|&nbsp; <a href="https://aksaranetra.vercel.app/">Live demo</a></p>
 </td>
 </tr>
 <tr>
@@ -77,13 +77,13 @@ I enjoy building full-stack apps from messy ideas. I care about how they feel to
   <em>Shipped</em>
   <p>Publishes student projects and club articles through a Sanity CMS.</p>
   <p><code>Astro</code> <code>React</code> <code>Sanity</code></p>
-  <p><a href="https://github.com/Randevough/website-ukm-coding">Repo</a> ? <a href="https://ukmcoding.site/">Live demo</a></p>
+  <p><a href="https://github.com/Randevough/website-ukm-coding">Repo</a> &nbsp;|&nbsp; <a href="https://ukmcoding.site/">Live demo</a></p>
 </td>
 <td width="50%" valign="top">
   <img src="./assets/preview/andalasia-creative-preview.webp" width="100%" alt="Andalasia Creative preview" />
   <strong>Andalasia Creative</strong><br />
   <em>Shipped</em>
-  <p>Showcases the agency?s production and event work.</p>
+  <p>Showcases the agency's production and event work.</p>
   <p><code>React</code> <code>Tailwind CSS</code> <code>Vite</code></p>
   <p><a href="https://andalasiagroup.com/">Live demo</a></p>
 </td>
