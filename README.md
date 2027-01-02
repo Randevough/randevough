@@ -25,11 +25,19 @@
   <a href="https://instagram.com/rafi_feranda"><img height="20" src="https://img.shields.io/badge/Instagram-181818?style=flat&logo=instagram&logoColor=f5f5f2" alt="Instagram @rafi_feranda" /></a>
 </p>
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chapters/01-dark.svg" /> <img src="./assets/chapters/01.svg" height="26" alt="01" /></picture> About
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-01-about-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-01-about.svg" />
+  <img src="./assets/section-01-about.svg" width="100%" alt="01 / About" />
+</picture>
 
 I enjoy building full-stack apps from messy ideas. I care about how they feel to use and like working with people to get them shipped.
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chapters/02-dark.svg" /> <img src="./assets/chapters/02.svg" height="26" alt="02" /></picture> What I Do
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-02-what-i-do-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-02-what-i-do.svg" />
+  <img src="./assets/section-02-what-i-do.svg" width="100%" alt="02 / What I Do" />
+</picture>
 
 <table>
 <tr>
@@ -49,7 +57,11 @@ I enjoy building full-stack apps from messy ideas. I care about how they feel to
 </tr>
 </table>
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chapters/03-dark.svg" /> <img src="./assets/chapters/03.svg" height="26" alt="03" /></picture> Selected Work
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-03-selected-work-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-03-selected-work.svg" />
+  <img src="./assets/section-03-selected-work.svg" width="100%" alt="03 / Selected Work" />
+</picture>
 
 <table>
 <tr>
@@ -90,7 +102,11 @@ I enjoy building full-stack apps from messy ideas. I care about how they feel to
 </tr>
 </table>
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chapters/04-dark.svg" /> <img src="./assets/chapters/04.svg" height="26" alt="04" /></picture> Tech Stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-04-tech-stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-04-tech-stack.svg" />
+  <img src="./assets/section-04-tech-stack.svg" width="100%" alt="04 / Tech Stack" />
+</picture>
 
 ### FRONTEND
 
@@ -128,7 +144,11 @@ I enjoy building full-stack apps from messy ideas. I care about how they feel to
   <img src="https://img.shields.io/badge/Git-181818?style=flat&logo=git&logoColor=F05032" alt="Git" />
 </p>
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chapters/05-dark.svg" /> <img src="./assets/chapters/05.svg" height="26" alt="05" /></picture> GitHub Activity
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-05-github-activity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-05-github-activity.svg" />
+  <img src="./assets/section-05-github-activity.svg" width="100%" alt="05 / GitHub Activity" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Randevough/randevough/output/galaga-contribution-graph-dark.svg" />

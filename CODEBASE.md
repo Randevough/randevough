@@ -2,7 +2,7 @@
 
 - `README.md` is the GitHub profile page.
 - `assets/hero*.svg` and `assets/footer*.svg` hold the light and dark cover and footer art.
-- `assets/chapters/` holds the numbered tape stickers used alongside Markdown headings.
+- `assets/section-0*.svg` holds the five full-width section banners in light and dark variants.
 - `assets/scribbles/` holds the light and dark Build, Design, and Lead icons.
 - `assets/badges/` holds the Portfolio and CV badges reused in both contact rows.
 - `assets/preview/` holds project screenshots as WebP files, up to 1200 px wide.
