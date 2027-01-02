@@ -1,7 +1,10 @@
 # Codebase map
 
 - `README.md` is the GitHub profile page.
-- `assets/` holds the local header, section, and footer SVGs.
+- `assets/hero*.svg` and `assets/footer*.svg` hold the light and dark cover and footer art.
+- `assets/chapters/` holds the numbered tape stickers used alongside Markdown headings.
+- `assets/scribbles/` holds the light and dark Build, Design, and Lead icons.
+- `assets/badges/` holds the Portfolio and CV badges reused in both contact rows.
 - `assets/preview/` holds project screenshots as WebP files, up to 1200 px wide.
 - `.github/workflows/generate-galaga.yml` generates the light and dark contribution graphs. It runs daily, on pushes to `main`, and on manual dispatch. The README loads both SVGs from the root of the `output` branch.
 
